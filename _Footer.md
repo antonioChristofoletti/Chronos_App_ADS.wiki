@@ -6,7 +6,7 @@ The ideia of the app is control the activities of electricians, mechanics and ot
 
 ## Application Video
 
-[Application Video (It was used in the application presentation in the college)](https://www.youtube.com/watch?v=hfE02joJbJU)
+[Application Video (It was used in the application presentation at the college)](https://www.youtube.com/watch?v=hfE02joJbJU)
 
 ## Database Diagram
 
