@@ -10,4 +10,4 @@ The ideia of the app is control the activities of electricians, mechanics and ot
 
 ## Database Diagram
 
-
+[Database Diagram](https://drive.google.com/open?id=1Ka6zYokR9rPDQh3jT4NyattcoR-MZEwY)
